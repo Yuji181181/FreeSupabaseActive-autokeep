@@ -1,4 +1,4 @@
-# Supabase Free Plan Keep-Alive Script for GAS (Google Apps Script)
+# Supabase Free Plan Keep-Alive Script for GAS
 
 Supabaseの無料プランプロジェクトが、7日間の非アクティブ状態により自動的にスリープ（一時停止）するのを防ぐためのGoogle Apps Scriptです。
 
@@ -71,3 +71,4 @@ GASエディタに貼り付けたコードの上部にある、設定が必要�
 * このスクリプトは、あくまで**プロジェクトのスリープ（一時停止）を防ぐ**ことのみを目的としています。
 * 無料プランのリソース上限（例: データベースサイズ 500MB、ストレージ 1GB、月間APIリクエスト数など）に達した場合は、このスクリプトを実行していてもプロジェクトは制限されます。
 * `anonKey` は公開キー（public key）であり、セキュリティ上のリスクは低いですが、気になる場合はGASの「[スクリプトプロパティ](https://developers.google.com/apps-script/guides/properties)」を使用してキーをコードから分離することを推奨します。
+
